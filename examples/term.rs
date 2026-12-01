@@ -1096,7 +1096,7 @@ struct Opts {
     #[clap(short = 'C', default_value = "/dev/null")]
     cq_log: String,
 
-    #[clap(short, help = "AGW port number (default: 0)")]
+    #[clap(short, help = "AGW port number (default: 1)")]
     port: Option<u8>,
 
     // 240 = 0xF0
@@ -1195,7 +1195,7 @@ impl Opts {
                 .agw_addr
                 .clone()
                 .unwrap_or_else(|| DEFAULT_AGW_ADDR.to_string()),
-            port: Port(self.port.unwrap_or(0)),
+            port: Port(self.port.unwrap_or(1)),
             pid: Pid(self.pid.unwrap_or(240)),
             src,
             dst,
