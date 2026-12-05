@@ -17,9 +17,6 @@ libc = "0.2.155"
 thiserror = "2.0.18"
 regex = "1.12.3"
 
-[build-dependencies]
-cc = "1.1.7"
-
 [dev-dependencies]
 cursive = "0"
 clap = { version = "4.5.3", features = ["derive"] }
