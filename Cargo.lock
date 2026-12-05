@@ -19,11 +19,10 @@ checksum = "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
 
 [[package]]
 name = "agw"
-version = "0.12.1"
+version = "0.12.2"
 dependencies = [
  "anyhow",
  "backtrace",
- "cc",
  "chrono",
  "clap",
  "crossbeam-channel",
